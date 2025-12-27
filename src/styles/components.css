@@ -1,6 +1,44 @@
 /*ID Styling*/
 
 /*Class Styling*/
+.board-cell {
+    border: 1px solid #3e3e3e;
+    display: inline-block;
+    background-color: #f9f9f9;
+    font-size: 12px;
+    text-align: center;
+    line-height: 40px;
+    word-wrap: break-word;
+}
+
+.occupied {
+    background-color: #6F86FF;
+}
+
+.hit {
+    background-color: #ff4757;
+    animation: hitPulse 0.3s ease-in-out;
+    cursor: not-allowed;
+    transition: background-color 0.2s ease;
+}
+
+
+.miss {
+    color: #ff4757;
+    cursor: not-allowed;
+    transition: background-color 0.2s ease;
+    font-weight: 400;
+    font-size: 4em;
+    text-align: center;
+    padding: 0;
+}
+
+
+@keyframes hitPulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
 
 /* ham menu */
 .ham-menu {
